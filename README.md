@@ -56,7 +56,7 @@ Selling price below box quantity: add a 20% upcharge.
 |---|---|
 | CES | 6.94% |
 | Siegenia + KFV | 3.5% |
-| OnLevel | 3.4% |
+| OnLevel | 3.4% (not offered in the calculator) |
 | PHI | 3% |
 | Spax | 1.8% |
 | Stadur | 7% |
@@ -103,3 +103,4 @@ How it works:
 | 2026-11 | Workbook replaced with the updated version (helper columns E, G, I); surcharge is charged on the net purchase price only, not on freight. |
 | 2026-11 | Calculator design based on fentro.com: Fentro Hardware Systems logo at the top left, grey Fentro arrow in the background, dark grey header row with Fabricator (green), Non Fabricator (blue) and End Customer (red). |
 | 2026-12 | Version 1.1: 8% OnLevel removed from the calculator's Surcharge dropdown (still listed in the workbook). |
+| 2026-12 | Version 1.2: 3.4% OnLevel removed from the calculator's Surcharge dropdown (still listed in the workbook). |
