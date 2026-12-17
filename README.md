@@ -86,7 +86,7 @@ Selling price below box quantity: add a 20% upcharge.
 
 How it works:
 
-- The current version (for example "Version 1.3") is shown in small text below the hint "Enter the purchase price…". It matches the latest version in the change log below.
+- The current version (for example "Version 1.3") is shown in a small green badge below the hint "Enter the purchase price…". It matches the latest version in the change log below.
 - One row like the Excel sheet: Purchase Price, Siegenia MG, Siegenia Discount, Surcharge, Freight %, Exchange Rate, Landed Cost, Profit Margin %, then the Fabricator, Non Fabricator and End Customer selling prices in CAD.
 - Enter the purchase price; choose Siegenia MG, Surcharge, Freight, Exchange Rate and Margin from the dropdowns. Surcharge, Freight and Margin also have "none" and a "Custom" option.
 - Exchange rate is fixed to 1.60 EUR or 1.40 USD. Choosing "Other rate…" shows "Management approval required" and keeps the current rate.
