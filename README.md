@@ -60,7 +60,7 @@ Selling price below box quantity: add a 20% upcharge.
 | PHI | 3% |
 | Spax | 1.8% |
 | Stadur | 7% |
-| OnLevel | 8% (not offered in the calculator) |
+| OnLevel | 8% |
 | Wemaro | to be checked |
 | Gebhardt (tariffs) | 50% |
 
@@ -104,3 +104,4 @@ How it works:
 | 2026-11 | Calculator design based on fentro.com: Fentro Hardware Systems logo at the top left, grey Fentro arrow in the background, dark grey header row with Fabricator (green), Non Fabricator (blue) and End Customer (red). |
 | 2026-12 | Version 1.1: 8% OnLevel removed from the calculator's Surcharge dropdown (still listed in the workbook). |
 | 2026-12 | Version 1.2: 3.4% OnLevel removed from the calculator's Surcharge dropdown (still listed in the workbook). |
+| 2026-12 | Version 1.3: 8% OnLevel back in the calculator's Surcharge dropdown. |
